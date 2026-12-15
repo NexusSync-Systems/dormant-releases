@@ -9,7 +9,7 @@
   · macOS 14 Sonoma or later · signed and notarized
 </p>
 
-[English](#english) · [Česky](#česky)
+[Website](https://nexusstack.eu/en/dormant) · [English](#english) · [Česky](#česky)
 
 ---
 
@@ -44,6 +44,7 @@ Dormant has no server and collects no data. You sign in to GitHub on github.com 
 the token is stored only in your Mac's Keychain. Dormant sees only the repositories your own
 account can access and talks only to GitHub. You can revoke access any time at
 [github.com/settings/applications](https://github.com/settings/applications).
+Full privacy policy (Czech): [nexusstack.eu/aplikace/dormant/ochrana-udaju](https://nexusstack.eu/aplikace/dormant/ochrana-udaju).
 
 ---
 
@@ -75,6 +76,8 @@ Dormant nemá žádný server a nic nesbírá. Ke GitHubu se přihlašuješ na g
 token je jen v Klíčence tvého Macu. Dormant vidí jen repozitáře, ke kterým má přístup tvůj vlastní
 účet, a mluví jen s GitHubem. Přístup kdykoli zrušíš na
 [github.com/settings/applications](https://github.com/settings/applications).
+Celé zásady: [nexusstack.eu/aplikace/dormant/ochrana-udaju](https://nexusstack.eu/aplikace/dormant/ochrana-udaju).
+Stránka aplikace: [nexusstack.eu/dormant](https://nexusstack.eu/dormant).
 
 ---
 
