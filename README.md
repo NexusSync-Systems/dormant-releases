@@ -2,30 +2,81 @@
 
 <h1 align="center">Dormant</h1>
 
-**Free up disk space. Keep every project one click away.**
+<p align="center"><b>Free up disk space. Keep every project one click away.</b></p>
+
+<p align="center">
+  <a href="https://github.com/NexusSync-Systems/dormant-releases/releases/latest/download/Dormant.dmg"><b>Download Dormant.dmg</b></a>
+  · macOS 14 Sonoma or later · signed and notarized
+</p>
+
+[English](#english) · [Česky](#česky)
+
+---
+
+## English
 
 Dormant puts inactive Git projects to sleep: it frees their disk space, keeps your secrets
 and local files safe, and restores everything exactly where it was with a single click.
 
-**Uvolní místo na disku a každý projekt nechá na jedno kliknutí.** Neaktivní projekty
-z GitHubu zmizí z disku, jejich složka zůstane jako rezervace, lokální soubory a tajemství
-jdou do trezoru a projekt se vrátí přesně na místo.
+- **Sleep**: projects you haven't touched for a while leave the disk. The folder stays as a
+  placeholder; `.env` files, keys and other local files that aren't on GitHub go to a vault.
+- **Wake**: one click (or a double-click in Finder) brings the project back to the same place,
+  local files included.
+- **Safe by default**: Dormant won't put a project to sleep while anything exists only on your Mac.
+  It can push missing commits or save uncommitted work to a backup branch for you — only after you
+  confirm, never with `--force`, and never if it finds a secret or a file over 50 MB.
+- **GitHub accounts**: personal, work and organization accounts, GitHub Enterprise Server,
+  organizations with SSO. Create a repo for a project that has none, or download repos you don't
+  have on disk yet.
+- **Menu bar app** with a daily background check and notifications before anything goes to sleep.
 
-## Stažení / Download
+The app's interface is currently in Czech; an English version is planned.
 
-Nejnovější verze je v [Releases](../../releases/latest): stáhni `Dormant.dmg`, otevři ho
-a přetáhni Dormant do Aplikací. Aplikace je podepsaná a notarizovaná společností
-NexusSync Systems s.r.o.
+### Install
 
-- macOS 14 Sonoma nebo novější
-- účet na GitHubu (přihlášení přímo v aplikaci; token zůstává jen v Klíčence tvého Macu)
+Download [`Dormant.dmg`](https://github.com/NexusSync-Systems/dormant-releases/releases/latest/download/Dormant.dmg),
+open it and drag Dormant to Applications. On first launch it offers to install the `dormant`
+command and the daily check.
 
-## Soukromí / Privacy
+### Privacy
 
-Dormant nemá žádný server. Přihlášení ke GitHubu probíhá přes GitHub (Device Flow)
-a token uloží jen do Klíčenky na tvém Macu. Dormant vidí jen repozitáře, ke kterým má
-přístup tvůj vlastní účet.
+Dormant has no server and collects no data. You sign in to GitHub on github.com (device flow);
+the token is stored only in your Mac's Keychain. Dormant sees only the repositories your own
+account can access and talks only to GitHub. You can revoke access any time at
+[github.com/settings/applications](https://github.com/settings/applications).
 
 ---
 
-Tohle repozitář obsahuje jen vydání aplikace. © NexusSync Systems s.r.o.
+## Česky
+
+Dormant uspává neaktivní projekty z GitHubu: uvolní místo na disku, schová tajemství a lokální
+soubory do trezoru a jedním kliknutím vrátí všechno přesně na místo.
+
+- **Uspání**: projekty, na kterých se dlouho nepracovalo, zmizí z disku. Složka zůstane jako
+  rezervace; `.env`, klíče a další lokální soubory, které nejsou na GitHubu, jdou do trezoru.
+- **Probuzení**: jedno kliknutí (nebo dvojklik ve Finderu) vrátí projekt na stejné místo
+  i s lokálními soubory.
+- **Bezpečně**: Dormant neuspí projekt, dokud je něco jen na tvém Macu. Chybějící commity umí
+  pushnout a rozdělanou práci uložit do záložní větve — jen po tvém potvrzení, nikdy s `--force`
+  a nikdy, když najde tajemství nebo soubor nad 50 MB.
+- **GitHub účty**: osobní, pracovní i organizace, GitHub Enterprise Server, organizace se SSO.
+  Projektu bez GitHubu založí repo, repozitáře, které na disku nemáš, stáhne.
+- **Aplikace v liště** s denní kontrolou a upozorněním, než něco usne.
+
+### Instalace
+
+Stáhni [`Dormant.dmg`](https://github.com/NexusSync-Systems/dormant-releases/releases/latest/download/Dormant.dmg),
+otevři ho a přetáhni Dormant do Aplikací. Při prvním spuštění nabídne instalaci příkazu
+`dormant` a denní kontroly.
+
+### Soukromí
+
+Dormant nemá žádný server a nic nesbírá. Ke GitHubu se přihlašuješ na github.com (Device Flow),
+token je jen v Klíčence tvého Macu. Dormant vidí jen repozitáře, ke kterým má přístup tvůj vlastní
+účet, a mluví jen s GitHubem. Přístup kdykoli zrušíš na
+[github.com/settings/applications](https://github.com/settings/applications).
+
+---
+
+This repository contains releases only. Tento repozitář obsahuje jen vydání.
+© NexusSync Systems s.r.o.
