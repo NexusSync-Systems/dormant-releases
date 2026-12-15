@@ -30,7 +30,7 @@ and local files safe, and restores everything exactly where it was with a single
   have on disk yet.
 - **Menu bar app** with a daily background check and notifications before anything goes to sleep.
 
-The app's interface is currently in Czech; an English version is planned.
+Dormant speaks English and Czech, following your Mac's preferred languages.
 
 ### Install
 
@@ -67,6 +67,8 @@ soubory do trezoru a jedním kliknutím vrátí všechno přesně na místo.
 - **GitHub účty**: osobní, pracovní i organizace, GitHub Enterprise Server, organizace se SSO.
   Projektu bez GitHubu založí repo, repozitáře, které na disku nemáš, stáhne.
 - **Aplikace v liště** s denní kontrolou a upozorněním, než něco usne.
+
+Dormant mluví česky i anglicky podle preferovaných jazyků Macu.
 
 ### Instalace
 
