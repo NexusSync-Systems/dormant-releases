@@ -38,10 +38,14 @@ Download [`Dormant.dmg`](https://github.com/NexusSync-Systems/dormant-releases/r
 open it and drag Dormant to Applications. On first launch it offers to install the `dormant`
 command and the daily check.
 
+From 1.4.0 on, Dormant updates itself: it checks for a new version once a day and installs it
+after you confirm (Settings → General). Updates are signed; coming from 1.3.0, update manually once.
+
 ### Privacy
 
 Dormant has no server and collects no data. You sign in to GitHub on github.com (device flow);
-the token is stored only in your Mac's Keychain. Dormant sees only the repositories your own
+the token is stored only in your Mac's Keychain. The daily update check downloads the version list
+from this repository and sends nothing about you or your projects. Dormant sees only the repositories your own
 account can access and talks only to GitHub. You can revoke access any time at
 [github.com/settings/applications](https://github.com/settings/applications).
 Full privacy policy (Czech): [nexusstack.eu/aplikace/dormant/ochrana-udaju](https://nexusstack.eu/aplikace/dormant/ochrana-udaju).
@@ -70,10 +74,15 @@ Stáhni [`Dormant.dmg`](https://github.com/NexusSync-Systems/dormant-releases/re
 otevři ho a přetáhni Dormant do Aplikací. Při prvním spuštění nabídne instalaci příkazu
 `dormant` a denní kontroly.
 
+Od verze 1.4.0 se Dormant aktualizuje sám: jednou denně zkontroluje, jestli nevyšla nová verze,
+a nainstaluje ji po potvrzení (Nastavení → Obecné). Aktualizace jsou podepsané; z 1.3.0 je
+potřeba jednou aktualizovat ručně.
+
 ### Soukromí
 
 Dormant nemá žádný server a nic nesbírá. Ke GitHubu se přihlašuješ na github.com (Device Flow),
-token je jen v Klíčence tvého Macu. Dormant vidí jen repozitáře, ke kterým má přístup tvůj vlastní
+token je jen v Klíčence tvého Macu. Denní kontrola aktualizací stáhne seznam verzí z tohoto
+repozitáře a nic o tobě ani o projektech neposílá. Dormant vidí jen repozitáře, ke kterým má přístup tvůj vlastní
 účet, a mluví jen s GitHubem. Přístup kdykoli zrušíš na
 [github.com/settings/applications](https://github.com/settings/applications).
 Celé zásady: [nexusstack.eu/aplikace/dormant/ochrana-udaju](https://nexusstack.eu/aplikace/dormant/ochrana-udaju).
