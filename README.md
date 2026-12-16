@@ -29,6 +29,7 @@ and local files safe, and restores everything exactly where it was with a single
   organizations with SSO. Create a repo for a project that has none, or download repos you don't
   have on disk yet.
 - **Menu bar app** with a daily background check and notifications before anything goes to sleep.
+- **“Where I left off” summary** (optional): a local model through [Ollama](https://ollama.com) writes a short note when a project goes to sleep and shows it when it wakes up. Your code never leaves the Mac.
 
 Dormant speaks English and Czech, following your Mac's preferred languages.
 
@@ -67,6 +68,7 @@ soubory do trezoru a jedním kliknutím vrátí všechno přesně na místo.
 - **GitHub účty**: osobní, pracovní i organizace, GitHub Enterprise Server, organizace se SSO.
   Projektu bez GitHubu založí repo, repozitáře, které na disku nemáš, stáhne.
 - **Aplikace v liště** s denní kontrolou a upozorněním, než něco usne.
+- **Shrnutí „kde jsem skončil“** (volitelné): lokální model přes [Ollamu](https://ollama.com) při uspání napíše krátkou poznámku a po probuzení ji ukáže. Kód neopustí Mac.
 
 Dormant mluví česky i anglicky podle preferovaných jazyků Macu.
 
