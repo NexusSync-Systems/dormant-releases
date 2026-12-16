@@ -2,14 +2,17 @@
 
 <h1 align="center">Dormant</h1>
 
-<p align="center"><b>Free up disk space. Keep every project one click away.</b></p>
+<p align="center"><b>Free up disk space. Keep every project one click away.</b><br>
+<b>Uvolní místo na disku. Každý projekt na jedno kliknutí.</b></p>
 
 <p align="center">
   <a href="https://github.com/NexusSync-Systems/dormant-releases/releases/latest/download/Dormant.dmg"><b>Download Dormant.dmg</b></a>
-  · macOS 14 Sonoma or later · signed and notarized
+  · macOS 14 Sonoma or later · signed and notarized<br>
+  <a href="https://github.com/NexusSync-Systems/dormant-releases/releases/latest/download/Dormant.dmg"><b>Stáhnout Dormant.dmg</b></a>
+  · macOS 14 a novější · podepsané a notarizované
 </p>
 
-[Website](https://nexusstack.eu/en/dormant) · [English](#english) · [Česky](#česky)
+[Website](https://nexusstack.eu/en/dormant) · [Web česky](https://nexusstack.eu/dormant) · [English](#english) · [Česky](#česky)
 
 ---
 
