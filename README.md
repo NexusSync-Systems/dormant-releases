@@ -12,6 +12,8 @@
   · macOS 14 a novější · podepsané a notarizované
 </p>
 
+<p align="center"><img src="menu.png" width="406" alt="Dormant menu: projects sleeping soon, asleep and active, 7.4 GB freed"></p>
+
 [Website](https://nexusstack.eu/en/dormant) · [Web česky](https://nexusstack.eu/dormant) · [Source code (MIT) / Zdrojový kód](https://github.com/NexusSync-Systems/dormant) · [English](#english) · [Česky](#česky)
 
 ---
