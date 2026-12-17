@@ -12,7 +12,7 @@
   · macOS 14 a novější · podepsané a notarizované
 </p>
 
-[Website](https://nexusstack.eu/en/dormant) · [Web česky](https://nexusstack.eu/dormant) · [English](#english) · [Česky](#česky)
+[Website](https://nexusstack.eu/en/dormant) · [Web česky](https://nexusstack.eu/dormant) · [Source code (MIT) / Zdrojový kód](https://github.com/NexusSync-Systems/dormant) · [English](#english) · [Česky](#česky)
 
 ---
 
